@@ -304,10 +304,19 @@ export type IntelClipPreset = 'fast' | 'medium' | 'slow';
 export type ClipPreset =
   CpuClipPreset | NvidiaClipPreset | Av1NvencPreset | AmdClipPreset | IntelClipPreset;
 
-export type AppTheme = 'segra' | 'midnight' | 'slate' | 'crimson' | 'emerald';
+export type AppTheme =
+  | 'segra'
+  | 'oled'
+  | 'violet'
+  | 'midnight'
+  | 'slate'
+  | 'crimson'
+  | 'emerald';
 
 export const APP_THEMES: { id: AppTheme; label: string; bg: string; primary: string }[] = [
   { id: 'segra', label: 'Segra', bg: '#132733', primary: '#fecb00' },
+  { id: 'oled', label: 'OLED', bg: '#000000', primary: '#f4f4f5' },
+  { id: 'violet', label: 'Violet', bg: '#050508', primary: '#a238ff' },
   { id: 'midnight', label: 'Midnight', bg: '#0c0e13', primary: '#3b82f6' },
   { id: 'slate', label: 'Slate', bg: '#16181d', primary: '#22d3ee' },
   { id: 'crimson', label: 'Crimson', bg: '#140f12', primary: '#f43f5e' },
